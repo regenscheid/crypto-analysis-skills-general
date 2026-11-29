@@ -1,0 +1,102 @@
+[
+  {
+    "id": "supplied-hypotheses",
+    "query": "I have two conjectures about a symmetric design. Review how the published evidence bears on each and explain which open question deserves attention first.",
+    "expected": "symmetric-attack-hypothesis-generator-and-triage"
+  },
+  {
+    "id": "shared-observation",
+    "query": "We already have rival explanations for a block-cipher observation. Which reference will help compare their predictions, including what the evidence cannot settle?",
+    "expected": "symmetric-attack-hypothesis-generator-and-triage"
+  },
+  {
+    "id": "empty-domain",
+    "query": "Can a verification succeed when a theorem’s input type is empty? I want to audit the formal specification and find a meaningful witness.",
+    "expected": "specification-validation-and-vacuity-audit"
+  },
+  {
+    "id": "reference-alias",
+    "query": "In a correctness proof, the purported reference is an alias of the program under test. How do I compare their definitions against the written requirements?",
+    "expected": "specification-validation-and-vacuity-audit"
+  },
+  {
+    "id": "quantified-width",
+    "query": "A word equation holds for 32-bit wraparound and I want to formalize it in Lean. What is the difference between proving it at one width and at an arbitrary bit-vector width?",
+    "expected": "lean-bitvectors-and-word-arithmetic"
+  },
+  {
+    "id": "word-encoding",
+    "query": "I am proving a Lean identity between two expressions that pack bytes into a machine word. Which guide covers word width, byte order and shifts?",
+    "expected": "lean-bitvectors-and-word-arithmetic"
+  },
+  {
+    "id": "oracle-loss",
+    "query": "A KEM proof measures a quantum oracle query before programming a point. Which results justify this game transition and bound the loss?",
+    "expected": "qrom-and-post-quantum-proof-modeling"
+  },
+  {
+    "id": "quantum-view",
+    "query": "The adversary can query a random function in superposition. I want to review the post-quantum security reduction that replaces that oracle.",
+    "expected": "qrom-and-post-quantum-proof-modeling"
+  },
+  {
+    "id": "certificate-control",
+    "query": "A SAT proof is supplied in LRAT format. Verify the CNF and certificate with a separate checker.",
+    "expected": "sat-lrat-certification"
+  },
+  {
+    "id": "sampling-control",
+    "query": "The outcome of a simulation suggests a pattern. How should I distinguish exploratory evidence from statistical confirmation and report the uncertainty?",
+    "expected": "empirical-statistical-and-heuristic-claim-separation"
+  },
+  {
+    "id": "confirmation-impossible-domain",
+    "query": "A proof assistant accepts my safety theorem, but every admissible state would have to satisfy two contradictory bounds. How can I check whether the specification has any examples?",
+    "expected": "specification-validation-and-vacuity-audit"
+  },
+  {
+    "id": "confirmation-same-definition",
+    "query": "The reference routine and the implementation both expand to an identical definition. How do I tell what the equality theorem proves about the external specification?",
+    "expected": "specification-validation-and-vacuity-audit"
+  },
+  {
+    "id": "confirmation-rival-conjectures",
+    "query": "Our review of a block cipher lists two hypotheses that fit the measurements equally well. How do we compare the evidence for these conjectures and explain which issue is still open?",
+    "expected": "symmetric-attack-hypothesis-generator-and-triage"
+  },
+  {
+    "id": "confirmation-word-proof",
+    "query": "In Lean my program builds a word from two bytes using shifts. I need to show it agrees with the fixed-width arithmetic definition for every input.",
+    "expected": "lean-bitvectors-and-word-arithmetic"
+  },
+  {
+    "id": "confirmation-quantum-games",
+    "query": "I am reviewing a sequence of games for a post-quantum signature. One step changes the answer at a point the adversary may already have queried in superposition. Which proof obligations apply?",
+    "expected": "qrom-and-post-quantum-proof-modeling"
+  },
+  {
+    "id": "confirmation-axioms",
+    "query": "A theorem checks in Lean but depends on imported axioms. I need to audit the trusted computing base and document exactly which assumptions survive.",
+    "expected": "evidence-trust-and-tcb-audit"
+  },
+  {
+    "id": "interval-precondition",
+    "query": "The safety property of a buffer was proved only for indexes at least 12 and strictly less than 8. How can I check whether my formal statement applies to any valid buffer?",
+    "expected": "specification-validation-and-vacuity-audit"
+  },
+  {
+    "id": "rotation-proof",
+    "query": "My Lean program rotates a BitVec and a separate specification uses concatenation and extraction instead. I want to establish that these word operations agree.",
+    "expected": "lean-bitvectors-and-word-arithmetic"
+  },
+  {
+    "id": "oracle-observation",
+    "query": "A signature reduction uses an ordinary lazy random oracle table. Where should I check whether that proof also covers coherent quantum queries?",
+    "expected": "qrom-and-post-quantum-proof-modeling"
+  },
+  {
+    "id": "review-predictions",
+    "query": "Two proposed explanations for a published block cipher result share an assumption. Which guide helps me say precisely what further evidence would distinguish the hypotheses?",
+    "expected": "symmetric-attack-hypothesis-generator-and-triage"
+  }
+]

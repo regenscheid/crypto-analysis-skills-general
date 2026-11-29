@@ -244,6 +244,11 @@ behavior or scientific correctness. Use [portability cases](tests/portability-ca
 and [the evaluation contract](tests/evaluation-contract.md) for manual host trials.
 No live trials across every product are implied by these checks.
 
+To test skill discovery in another harness, submit the queries in the
+[portable discovery cases](tests/portable-discovery-cases.json) to its native
+skill search and record the rank of each expected name. Record any subsequent
+body load separately.
+
 After deliberately editing an imported skill, review its diff, run
 `python3 tools/import_skill_packs.py --accept-installed-changes`, then rerun both
 validators. This preserves the source hash and records local divergence. The

@@ -29,7 +29,7 @@ use its procedure; a skill not installed is unavailable, not inapplicable.
 | `slide-invariant-subspace-and-symmetry-analysis` | Find exploitable self-similarity in symmetric primitives: slid pairs, invariant subspaces and partitions … |
 | `stream-cipher-analysis` | Analyze stream-cipher initialization and keystream generation with correlation, algebraic and cube … |
 | `symmetric-attack-complexity-and-success-auditor` | Recompute a symmetric attack end to end, normalize resource units, check success probability and false … |
-| `symmetric-attack-hypothesis-generator-and-triage` | Generate falsifiable symmetric attack hypotheses from claims, design features, literature and reduced-round … |
+| `symmetric-attack-hypothesis-generator-and-triage` | Formulate or review research hypotheses about a symmetric primitive or block cipher. |
 | `symmetric-attack-transfer-and-adaptation` | Decompose a symmetric attack from the literature or prior work, map each indispensable requirement to a new … |
 | `symmetric-evidence-synthesis-and-research-backlog` | Turn symmetric attack records, proofs, reproductions, failures and disagreements into claim-level judgments … |
 | `symmetric-literature-attack-extractor` | Extract a published or discovered symmetric-cryptanalysis result into a normalized, source-grounded attack … |

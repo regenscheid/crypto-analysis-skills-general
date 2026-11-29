@@ -1,6 +1,6 @@
 ---
 name: specification-validation-and-vacuity-audit
-description: "Adversarially checks that a formal specification matches the intended cryptographic object and that accepted theorems are not vacuous, circular, self-referential, or scoped away from the attack surface."
+description: "Check a formal specification for vacuity or circular reasoning. Does the theorem hold vacuously because no input satisfies its preconditions? In a correctness proof, check if the reference is an alias for the program under test or calls it. Compare the definitions with the written requirements."
 metadata:
   version: "0.1.0"
   display-name: "Specification Validation and Vacuity Audit"
@@ -16,7 +16,21 @@ metadata:
 
 ## Purpose
 
-Adversarially checks that a formal specification matches the intended cryptographic object and that accepted theorems are not vacuous, circular, self-referential, or scoped away from the attack surface.
+For a lemma of the form `∀ x, P x → Q x`, try to give one input satisfying
+all the hypotheses in `P`. If the preconditions are inconsistent or the input
+type is empty, the statement holds vacuously. Failure to find a witness
+leaves satisfiability open.
+
+For example, a safety theorem might require an admissible state’s counter
+to satisfy both `n < limit` and `limit ≤ n`. These contradictory bounds
+exclude every state. Pick a state the written specification permits and
+check which formal precondition rejects it.
+
+For a proof of equality, trace the reference function and implementation
+to their definitions. If the reference is an alias for the implementation
+or calls it, look for an independent statement of the intended behavior.
+Agreement between the two expressions alone then says little about
+whether the program meets the written requirements.
 
 ## Use this skill when
 

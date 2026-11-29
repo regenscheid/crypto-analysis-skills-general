@@ -1,5 +1,5 @@
 {
-  "description_words": 4314,
+  "description_words": 4348,
   "errors": 0,
   "guard_errors": 0,
   "portability_errors": 0,
@@ -36,7 +36,7 @@
     }
   ],
   "schema_version": 1,
-  "skill_body_lines": 13312,
+  "skill_body_lines": 13341,
   "skill_count": 162,
   "skills": [
     {
@@ -712,10 +712,10 @@
       "name": "lean-agent-integration-pantograph-leandojo"
     },
     {
-      "description": "Formalizes fixed-width arithmetic, bit operations, carries, rotations, shifts, masks, endianness, and modular machine semantics in Lean, with decision procedures for bounded obligations.",
-      "description_words": 22,
+      "description": "Prove in Lean that optimized bit-vector expressions implement a fixed-width word specification. Check arithmetic, shifts, rotations and masks for equivalence under explicit overflow, carry and byte-order rules.",
+      "description_words": 27,
       "domain": "formal",
-      "lines": 89,
+      "lines": 93,
       "missing_relative_links": [],
       "name": "lean-bitvectors-and-word-arithmetic"
     },
@@ -1024,10 +1024,10 @@
       "name": "public-key-security-model-and-claim-formalizer"
     },
     {
-      "description": "Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum reductions without silently reusing classical ROM reasoning.",
-      "description_words": 18,
+      "description": "Model the quantum random oracle (QROM) in a post-quantum security proof. For a KEM or signature transform, audit each game hop for superposition queries, measurement, oracle reprogramming and the resulting concrete reduction loss.",
+      "description_words": 33,
       "domain": "formal",
-      "lines": 93,
+      "lines": 97,
       "missing_relative_links": [],
       "name": "qrom-and-post-quantum-proof-modeling"
     },
@@ -1184,10 +1184,10 @@
       "name": "smt-proof-production-and-reconstruction"
     },
     {
-      "description": "Adversarially checks that a formal specification matches the intended cryptographic object and that accepted theorems are not vacuous, circular, self-referential, or scoped away from the attack surface.",
-      "description_words": 27,
+      "description": "Check a formal specification for vacuity or circular reasoning. Does the theorem hold vacuously because no input satisfies its preconditions? In a correctness proof, check if the reference is an alias for the program under test or calls it. Compare the definitions with the written requirements.",
+      "description_words": 46,
       "domain": "formal",
-      "lines": 88,
+      "lines": 102,
       "missing_relative_links": [],
       "name": "specification-validation-and-vacuity-audit"
     },
@@ -1240,10 +1240,10 @@
       "name": "symmetric-attack-complexity-and-success-auditor"
     },
     {
-      "description": "Generate falsifiable symmetric attack hypotheses from claims, design features, literature and reduced-round findings, then rank them by claim impact and information gain. Use when a design map and claim model exist and directions must be chosen before expensive searches.",
-      "description_words": 39,
+      "description": "Formulate or review research hypotheses about a symmetric primitive or block cipher. Compare the claims and assumptions of competing conjectures, identify observations that would distinguish or refute proposed explanations, and prioritize the open questions.",
+      "description_words": 34,
       "domain": "symmetric",
-      "lines": 80,
+      "lines": 87,
       "missing_relative_links": [],
       "name": "symmetric-attack-hypothesis-generator-and-triage"
     },

@@ -1,6 +1,6 @@
 ---
 name: lean-bitvectors-and-word-arithmetic
-description: "Formalizes fixed-width arithmetic, bit operations, carries, rotations, shifts, masks, endianness, and modular machine semantics in Lean, with decision procedures for bounded obligations."
+description: "Prove in Lean that optimized bit-vector expressions implement a fixed-width word specification. Check arithmetic, shifts, rotations and masks for equivalence under explicit overflow, carry and byte-order rules."
 metadata:
   version: "0.1.0"
   display-name: "Lean Bit Vectors and Word Arithmetic"
@@ -16,7 +16,11 @@ metadata:
 
 ## Purpose
 
-Formalizes fixed-width arithmetic, bit operations, carries, rotations, shifts, masks, endianness, and modular machine semantics in Lean, with decision procedures for bounded obligations.
+For a word-level refinement, state the optimized implementation and reference
+operation over the same Lean `BitVec w` inputs. Prove that both expressions
+compute the same word with the specified wraparound, signedness and byte order.
+A proof at width 32 covers that width. Quantify over `w` when the claim ranges
+over word sizes.
 
 ## Use this skill when
 

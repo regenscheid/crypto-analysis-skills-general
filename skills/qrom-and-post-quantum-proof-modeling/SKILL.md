@@ -1,6 +1,6 @@
 ---
 name: qrom-and-post-quantum-proof-modeling
-description: "Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum reductions without silently reusing classical ROM reasoning."
+description: "Model the quantum random oracle (QROM) in a post-quantum security proof. For a KEM or signature transform, audit each game hop for superposition queries, measurement, oracle reprogramming and the resulting concrete reduction loss."
 metadata:
   version: "0.1.0"
   display-name: "QROM and Post-Quantum Proof Modeling"
@@ -16,7 +16,11 @@ metadata:
 
 ## Purpose
 
-Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum reductions without silently reusing classical ROM reasoning.
+Write down the two games at the disputed transition and which oracle the
+adversary can query in superposition in each game. Identify the theorem that
+justifies any measurement or reprogramming and write its loss as a function
+of the query count. If a classical lemma is cited, check its hypotheses under
+quantum access and record an unjustified hop as an open proof obligation.
 
 ## Use this skill when
 

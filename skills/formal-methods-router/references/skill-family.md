@@ -38,7 +38,7 @@ use its procedure; a skill not installed is unavailable, not inapplicable.
 | `jasmin-easycrypt-high-assurance-crypto` | Verifies high-performance cryptographic routines written in Jasmin by connecting assembly-like source … |
 | `lattice-witness-and-bound-certification` | Validates lattice bases, transformations, short/close vectors, decoded secrets, embeddings, norms, and … |
 | `lean-agent-integration-pantograph-leandojo` | Builds controlled LLM or search-agent interfaces to Lean using structured proof states, premise retrieval … |
-| `lean-bitvectors-and-word-arithmetic` | Formalizes fixed-width arithmetic, bit operations, carries, rotations, shifts, masks, endianness, and modular … |
+| `lean-bitvectors-and-word-arithmetic` | Prove in Lean that optimized bit-vector expressions implement a fixed-width word specification. |
 | `lean-certificate-import-and-reflection` | Imports externally generated SAT, pseudo-Boolean, algebraic, or other certificates into Lean and proves the … |
 | `lean-cryptographic-formalization` | Builds maintainable Lean 4 definitions and theorems for cryptographic algorithms, attack witnesses, algebraic … |
 | `lean-finite-algebra-and-number-theory` | Uses mathlib to formalize finite fields, modular rings, polynomials, quotient rings, matrices, groups, number … |
@@ -54,7 +54,7 @@ use its procedure; a skill not installed is unavailable, not inapplicable.
 | `proof-repair-and-maintenance` | Repairs proofs after specification, implementation, extraction, dependency, or prover changes while detecting … |
 | `proverif-symbolic-protocol-analysis` | Uses ProVerif’s Horn-clause abstraction and applied pi calculus to analyze secrecy … |
 | `pseudo-boolean-veripb-certification` | Certifies pseudo-Boolean feasibility, optimization, counting-related transformations, and lower/upper bounds … |
-| `qrom-and-post-quantum-proof-modeling` | Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum … |
+| `qrom-and-post-quantum-proof-modeling` | Model the quantum random oracle (QROM) in a post-quantum security proof. |
 | `quantum-algorithm-circuit-and-resource-verification` | Formalizes quantum cryptanalytic algorithms, reversible oracles, circuit transformations, correctness … |
 | `reduction-tightness-and-concrete-security` | Recomputes and mechanizes the complete quantitative loss of a reduction, including query powers, multi-user … |
 | `reflective-decision-procedure-design` | Builds small verified or proof-producing decision procedures for recurring cryptographic algebra, finite … |
@@ -63,7 +63,7 @@ use its procedure; a skill not installed is unavailable, not inapplicable.
 | `saw-cryptol-program-refinement` | Uses Cryptol specifications and SAW symbolic execution/refinement to verify C/LLVM, Rust/MIR, Java, or other … |
 | `shannonprover-agentic-easycrypt` | Applies a managed-agent architecture to EasyCrypt proof generation and repair, separating expert security … |
 | `smt-proof-production-and-reconstruction` | Uses SMT solvers for bit-vectors, arrays, arithmetic, datatypes, or combinations of theories while preserving … |
-| `specification-validation-and-vacuity-audit` | Adversarially checks that a formal specification matches the intended cryptographic object and that accepted … |
+| `specification-validation-and-vacuity-audit` | Check a formal specification for vacuity or circular reasoning. |
 | `squirrel-computational-and-pq-protocol-proof` | Uses Squirrel’s interactive higher-order logic for trace and equivalence properties of stateful protocols … |
 | `symcrypt-verified-crypto-workflow` | Applies the standards-to-executable-Lean-to-Aeneas-Rust methodology demonstrated by Microsoft’s verified … |
 | `tamarin-symbolic-protocol-analysis` | Models stateful cryptographic protocols with multiset rewriting, equational theories, trace properties … |
