@@ -17,6 +17,8 @@ The target resembles ML-KEM/Kyber, FrodoKEM, Saber, NewHope, or another LWE/MLWE
 
 ## Operating procedure
 
+For a machine-checked coefficient bound, use the [four-bit compression example](../lean-cryptographic-formalization/references/lean-replay.md). To carry it into a KEM correctness result, identify the decoding threshold, joint distribution of all error terms and the event on which a message bit can change.
+
 1. Transcribe key generation, encryption/encapsulation, decryption/decapsulation, compression/decompression, message encoding, hashes/KDFs, implicit rejection, and exact accepted encodings.
 2. Derive the induced LWE/MLWE/LWR instances for public key, ciphertext components, and auxiliary values; include sample count, module rank, distributions, compression noise, and reused public parameters.
 3. Run the lattice-estimator skill for primal, dual, hybrid, BKW, algebraic, and distribution-aware attacks; identify which component and sample set each estimate uses.

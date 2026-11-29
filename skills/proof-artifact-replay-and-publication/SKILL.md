@@ -41,10 +41,16 @@ Do not publish only a screenshot, prover success message, generated HTML, or fin
 
 This skill is an optional specialist route. Completion of an ordinary cryptanalysis task does not require invoking it unless the claim or evidence goal warrants formal methods.
 
+To check a supplied artifact, pick the [worked replay for its backend](../formal-methods-router/references/proof-workflows.md#worked-paths).
+Use a consumer statement or instance obtained independently of the proposed
+proof. Keep it fixed when testing a changed proof, game or certificate.
+The local runner records the real tools' outcomes for the packaged examples,
+including the deliberate failures. [Replay commands and prerequisites](references/local-replay.md)
+
 ## Operating procedure
 
 1. Create an immutable source snapshot or identify exact repository commits, submodules, package locks, container/Nix derivations, standards revisions, and generated-model inputs.
-2. Remove or neutralize the target proof body when evaluating an agent-generated proof, where the backend permits it, so cached objects or imported completed theorems cannot satisfy the task accidentally.
+2. Rebuild the submitted proof from its source. For a separate proof-authoring trial, give the author a disposable copy with the target proof removed, and retain an independent copy of the expected declaration. Check which target and dependency artifacts the build actually consumed.
 3. Build in an isolated environment with network access disabled after dependency acquisition. Record all commands, environment variables, CPU architecture, solver versions, and resource limits that can affect behavior.
 4. Regenerate extracted code models, generated constraints, and certificates from pinned inputs where feasible. Compare hashes with committed artifacts and explain any expected nondeterminism.
 5. Run the native kernel/checker, scan for forbidden admissions and unexpected axioms, validate every certificate, and execute independent witness checkers and test vectors.

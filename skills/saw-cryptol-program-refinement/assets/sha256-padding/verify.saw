@@ -1,0 +1,33 @@
+import "SHA256Padding.cry";
+bitcode <- llvm_load_module "sha256_padding.bc";
+
+let pad_contract n = do {
+    let byte = llvm_int 8;
+    let in_type = llvm_array n byte;
+    suffix <- llvm_fresh_var "tail" in_type;
+    input <- llvm_alloc_readonly in_type;
+    llvm_points_to input (llvm_term suffix);
+
+    // The output is distinct from the input and initially uninitialized.
+    let output_bytes = eval_int {{ `(PaddedBytes n) : [8] }};
+    output <- llvm_alloc (llvm_array output_bytes byte);
+
+    // N = 64 * full_blocks + n. For each n this reaches exactly the legal
+    // N below 2^61, including messages with a nonzero processed prefix.
+    full_blocks <- llvm_fresh_var "full_blocks" (llvm_int 55);
+    let total = {{ (0 : [3]) # full_blocks # (`n : [6]) }};
+    llvm_execute_func [input, llvm_term {{ `n : [32] }}, llvm_term total, output];
+    llvm_return (llvm_term {{ `(PaddedBytes n / 64) : [32] }});
+    llvm_points_to output (llvm_term {{ finalBytes suffix total }});
+};
+
+let check n_term = do {
+    let n = eval_int n_term;
+    print (str_concat "Checking tail bytes " (show n));
+    _ <- llvm_verify bitcode "sha256_final_blocks" [] false (pad_contract n) z3;
+    print (str_concat "Verified tail bytes " (show n));
+};
+
+_ <- prove_print z3 {{ fipsABC }};
+print "Verified FIPS abc padding";
+for (eval_list {{ [0 .. 63] : [64][8] }}) check;

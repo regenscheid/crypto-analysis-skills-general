@@ -14,6 +14,11 @@ metadata:
 
 # Lean Cryptographic Formalization
 
+Use the [pinned Lean project and audit walkthrough](references/lean-replay.md)
+to start from a blank directory or to check a submitted theorem against a
+fixed consumer statement. It includes modular rounding, ElGamal, Feistel
+inversion, hash framing and Deutsch's algorithm.
+
 ## Purpose
 
 Builds maintainable Lean 4 definitions and theorems for cryptographic algorithms, attack witnesses, algebraic structures, encodings, and exact correctness properties.

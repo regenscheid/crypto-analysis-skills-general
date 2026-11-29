@@ -17,6 +17,11 @@ The target encrypts or encapsulates by adding a low-weight error or solving a sy
 
 ## Operating procedure
 
+To practise a decoder-correctness and failure calculation, use the finite
+Hamming example and change the joint noise law. Then identify which parts
+must be proved for the code and distribution in the actual KEM.
+[Checked decoding probability](../exact-probability-counting-and-tail-bound-certification/references/hamming-replay.md)
+
 1. Record the public and secret code ensembles, field, length/dimension/redundancy, error weight/distribution, generator/parity-check representation, scramblers/permutations, quasi-cyclic blocks, decoding algorithm, and key/ciphertext encodings.
 2. Map the security claim to generic syndrome decoding, codeword finding, code indistinguishability, structural key recovery, quasi-cyclic variants, and the construction’s KEM/PKE transform.
 3. Run the ISD skill for exact finite-length decoding estimates, including multiple syndromes/targets, memory, nearest-neighbor subroutines, and quantum variants.

@@ -41,6 +41,11 @@ Do not formalize a generic statement such as “Grover gives a square-root speed
 
 This skill is an optional specialist route. Completion of an ordinary cryptanalysis task does not require invoking it unless the claim or evidence goal warrants formal methods.
 
+For a coherent-oracle proof, follow the [phase-kickback and Deutsch examples](../lean-cryptographic-formalization/references/lean-replay.md).
+The first checks arbitrary complex input amplitudes. The second combines the
+two branches and computes the exact measurement probability. Match a proposed
+circuit's register and oracle conventions to those definitions. [Quantum query model](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/deutsch-jozsa)
+
 ## Operating procedure
 
 1. Define the quantum access model first: Q1/Q2, coherent access to which primitive or data, qRAM assumptions, state preparation, measurement schedule, noise/error correction scope, and classical preprocessing.

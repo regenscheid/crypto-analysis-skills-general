@@ -14,6 +14,10 @@ metadata:
 
 # Exact Probability, Counting, and Tail-Bound Certification
 
+For a finite decoding experiment, compute the mass of actual failed executions
+and check that the distribution is normalized. The worked example includes
+the independence assumption and a correlated-noise exercise. [Hamming decoder in Lean](references/hamming-replay.md)
+
 ## Purpose
 
 Derives and checks exact probabilities, combinatorial counts, statistical distances, tail bounds, union bounds, and failure probabilities without silently replacing dependent structure by independence or floating approximations.

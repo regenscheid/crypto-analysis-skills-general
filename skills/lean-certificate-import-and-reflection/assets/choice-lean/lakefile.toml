@@ -1,0 +1,10 @@
+name = "choice_certificate"
+defaultTargets = ["Choice"]
+
+[[require]]
+name = "LRATCatcher"
+git = "https://github.com/leansolving/lrat-catcher.git"
+rev = "1362d2bbeec8e1d18fce811b48554a6696a0cb91"
+
+[[lean_lib]]
+name = "Choice"

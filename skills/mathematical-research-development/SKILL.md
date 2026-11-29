@@ -70,6 +70,7 @@ when deciding what a derivation or computation establishes. Review quantifiers,
 boundary cases, hidden assumptions, and dependence between lemmas. Separate
 development from independent checking when the conclusion warrants it. A formal
 proof assistant is one assurance option, not a requirement for doing mathematics.
+When a machine-checked result is requested, use the [proof workflows](../formal-methods-router/references/proof-workflows.md) to turn a paper lemma into a typed claim and a replayable result.
 
 If work was delegated, the main agent applies
 [orchestrator review](../crypto-investigate/reference/delegated-cryptanalysis-review.md)

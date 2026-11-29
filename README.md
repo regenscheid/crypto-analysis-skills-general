@@ -161,6 +161,16 @@ cost accounting, bounded negative results, and distinctions among proofs,
 exact checks, empirical observations, and unresolved claims. Formalization is
 optional; prose or an unreplayed proof file is never machine-checked evidence.
 
+The proof exercises cover algebra, exact decoding probabilities, adaptive
+security games, the SHA-256 choice function and C padding routine, certified
+optimization and a quantum random-oracle reduction. Each includes work for a
+proof author and an independent reviewer. [Formal proof workflows](skills/formal-methods-router/references/proof-workflows.md)
+
+Run `python3 tools/replay_proofs.py --only sat-lean` to check the SHA-256
+choice identity from its supplied certificate. Omit `--only` to run the suite
+with its documented dependencies. Each run writes fresh sources, logs and a
+summary recording which tools passed. [Local replay guide](skills/proof-artifact-replay-and-publication/references/local-replay.md)
+
 ## Capability-based behavior
 
 | Available capability | How to work | Without it |

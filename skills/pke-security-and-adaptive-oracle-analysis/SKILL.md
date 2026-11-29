@@ -17,6 +17,8 @@ The target exposes Encrypt/Decrypt or a PKE core inside a KEM, hybrid encryption
 
 ## Operating procedure
 
+For a machine-checked public-key reduction, follow the [EasyCrypt game walkthrough and ElGamal example](../easycrypt-proof-development/references/game-replay.md). Write the simulator's oracle interface and the admissible challenge/decryption calls for the selected security notion.
+
 1. Formalize the exact PKE game, message space/distribution, challenge restriction, decryption-oracle behavior, public-key validity assumptions, and multi-user setting.
 2. Decompose encryption into trapdoor/core operation, randomness generation, encoding/padding, redundancy/checking, symmetric wrapping, and serialization. Map which values are public, secret, recomputed, or validated.
 3. Test algebraic malleability, homomorphism, rerandomization, ciphertext scaling/translation, component substitution, and relations that preserve or predict plaintext validity.

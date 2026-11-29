@@ -1,0 +1,16 @@
+module SHA256Padding where
+
+// FIPS 180-4 section 5.1.1, specialized to whole bytes. After the marker,
+// use the smallest zero-byte count that puts the length at byte 56 mod 64.
+type ZeroBytes n = (55 + 64 - n) % 64
+type PaddedBytes n = n + 1 + ZeroBytes n + 8
+
+finalBytes : {n} (fin n, n <= 63) => [n][8] -> [64] -> [PaddedBytes n][8]
+finalBytes suffix totalBytes = suffix # [0x80] # zeros # bitLength
+  where
+    zeros = zero : [ZeroBytes n][8]
+    bitLength = split (totalBytes * 8) : [8][8]
+
+// The worked example in section 5.1.1 has 24 message bits.
+property fipsABC =
+  finalBytes "abc" 3 == split (0x61626380 # (0 : [416]) # (24 : [64]))

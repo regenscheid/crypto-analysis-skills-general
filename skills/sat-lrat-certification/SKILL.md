@@ -14,6 +14,10 @@ metadata:
 
 # SAT and LRAT Certification
 
+For a complete solver and checker run, use the [SHA-256 choice example](references/choice-replay.md).
+It includes the CNF, a replayable LRAT proof, an independently decoded
+SAT witness for a changed circuit, and a rejected certificate.
+
 ## Purpose
 
 Certifies Boolean satisfiability witnesses or unsatisfiability results using independent evaluation and LRAT/FRAT-derived proof checking, optionally importing the result into Lean.

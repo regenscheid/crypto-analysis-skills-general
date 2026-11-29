@@ -14,6 +14,11 @@ metadata:
 
 # SAW and Cryptol Program Refinement
 
+The [SHA-256 padding proof](references/sha256-padding.md) builds LLVM bitcode
+from C, verifies every byte-aligned tail against a Cryptol specification, and
+replays two defects. The author exercise adds a postcondition for bytes beyond
+the padded message.
+
 ## Purpose
 
 Uses Cryptol specifications and SAW symbolic execution/refinement to verify C/LLVM, Rust/MIR, Java, or other supported implementations against executable bit-level cryptographic models.

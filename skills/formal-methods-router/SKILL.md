@@ -20,6 +20,10 @@ backends; when a checker cannot run, return a plan or unreplayed source with the
 proof obligation still open. Native skill routing is optional: read available
 files or supplied text and identify missing specialist procedures.
 
+For a request to **create or verify a proof**, choose the obligation and
+work through the [proof workflows and replay examples](references/proof-workflows.md).
+They cover mathematical lemmas, classical and post-quantum cryptography,
+coherent quantum algorithms, symmetric primitives and hashes.
 
 ## Purpose
 

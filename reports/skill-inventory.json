@@ -5,7 +5,7 @@
   "portability_errors": 0,
   "route_characters": [
     {
-      "characters": 61089,
+      "characters": 61320,
       "host": "atlas",
       "name": "Atlas: verify a claim"
     },
@@ -15,7 +15,7 @@
       "name": "Atlas: assess a lattice scheme"
     },
     {
-      "characters": 68142,
+      "characters": 68373,
       "host": "claude-code",
       "name": "Claude Code: verify a claim"
     },
@@ -36,7 +36,7 @@
     }
   ],
   "schema_version": 1,
-  "skill_body_lines": 13191,
+  "skill_body_lines": 13261,
   "skill_count": 162,
   "skills": [
     {
@@ -115,7 +115,7 @@
       "description": "Analyzes Hamming-metric code-based PKE/KEMs\u2014including McEliece/Niederreiter, Classic McEliece, QC-MDPC/BIKE-like systems, and HQC\u2014through decoding, hidden-code structure, key indistinguishability, quasi-cyclic algebra, decryption failures, reaction attacks, and CCA transforms.",
       "description_words": 25,
       "domain": "public-key",
-      "lines": 64,
+      "lines": 69,
       "missing_relative_links": [],
       "name": "code-based-kem-and-pke-analysis"
     },
@@ -243,7 +243,7 @@
       "description": "Check whether one specified claim in a paper, report or security argument is correct, by auditing its reasoning or reproducing its evidence, and report supported, refuted or unresolved. Use for an assigned claim check; citing or applying a published result does not require one.",
       "description_words": 44,
       "domain": "core",
-      "lines": 254,
+      "lines": 257,
       "missing_relative_links": [],
       "name": "crypto-verify-claim"
     },
@@ -339,7 +339,7 @@
       "description": "Develops and checks computational cryptographic proofs in EasyCrypt using modules, probabilistic programs, relational judgments, equivalence reasoning, and concrete bounds.",
       "description_words": 19,
       "domain": "formal",
-      "lines": 88,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "easycrypt-proof-development"
     },
@@ -371,7 +371,7 @@
       "description": "Derives and checks exact probabilities, combinatorial counts, statistical distances, tail bounds, union bounds, and failure probabilities without silently replacing dependent structure by independence or floating approximations.",
       "description_words": 26,
       "domain": "formal",
-      "lines": 88,
+      "lines": 92,
       "missing_relative_links": [],
       "name": "exact-probability-counting-and-tail-bound-certification"
     },
@@ -443,7 +443,7 @@
       "description": "Chooses whether formalization is worthwhile and, when it is, routes the task to an appropriate proof, certificate, implementation, protocol, or witness workflow without imposing formal methods on ordinary cryptanalysis.",
       "description_words": 29,
       "domain": "formal",
-      "lines": 105,
+      "lines": 109,
       "missing_relative_links": [],
       "name": "formal-methods-router"
     },
@@ -515,7 +515,7 @@
       "description": "Evaluate hash functions, XOFs, compression functions, sponges and public permutations for collision, preimage, distinguishing, multicollision, herding and sponge-specific attacks. Use when the target is a hash or permutation; keeps primitive and full-construction properties apart.",
       "description_words": 34,
       "domain": "symmetric",
-      "lines": 65,
+      "lines": 67,
       "missing_relative_links": [],
       "name": "hash-and-permutation-analysis"
     },
@@ -691,7 +691,7 @@
       "description": "Analyzes MLWE/MLWR and related lattice PKE/KEMs from base encryption through compression, decryption failure, CCA transforms, ciphertext validity, algebraic structure, and implementation-visible oracle behavior.",
       "description_words": 23,
       "domain": "public-key",
-      "lines": 64,
+      "lines": 66,
       "missing_relative_links": [],
       "name": "lattice-kem-and-pke-analysis"
     },
@@ -723,7 +723,7 @@
       "description": "Imports externally generated SAT, pseudo-Boolean, algebraic, or other certificates into Lean and proves the connection from the encoded problem back to the original cryptographic proposition.",
       "description_words": 25,
       "domain": "formal",
-      "lines": 90,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "lean-certificate-import-and-reflection"
     },
@@ -731,7 +731,7 @@
       "description": "Builds maintainable Lean 4 definitions and theorems for cryptographic algorithms, attack witnesses, algebraic structures, encodings, and exact correctness properties.",
       "description_words": 19,
       "domain": "formal",
-      "lines": 90,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "lean-cryptographic-formalization"
     },
@@ -779,7 +779,7 @@
       "description": "Develop an explicitly stated mathematical question into definitions, lemmas, derivations, counterexamples, or scoped partial results. Use for a stated mathematical problem, proof exploration, an incomplete argument, or extended derivation work. Formal proof assistants are optional.",
       "description_words": 35,
       "domain": "core",
-      "lines": 102,
+      "lines": 103,
       "missing_relative_links": [],
       "name": "mathematical-research-development"
     },
@@ -795,7 +795,7 @@
       "description": "Analyze symmetric modes, MACs, key wrap and AEAD for privacy, authenticity, nonce behavior, tag bounds, domain separation, multi-user effects and misuse. Use when a block cipher, hash or permutation is composed into an encryption or authentication construction.",
       "description_words": 37,
       "domain": "symmetric",
-      "lines": 65,
+      "lines": 67,
       "missing_relative_links": [],
       "name": "mode-mac-and-aead-analysis"
     },
@@ -891,7 +891,7 @@
       "description": "Analyzes public-key encryption against one-way, IND-CPA, IND-CCA, non-malleability, plaintext-validity, padding-oracle, rerandomization, and adaptive-decryption attacks across classical and post-quantum schemes.",
       "description_words": 19,
       "domain": "public-key",
-      "lines": 60,
+      "lines": 62,
       "missing_relative_links": [],
       "name": "pke-security-and-adaptive-oracle-analysis"
     },
@@ -923,7 +923,7 @@
       "description": "Performs clean, isolated replay of proof and certificate artifacts and publishes a claim-scoped bundle containing theorem statements, sources, assumptions, hashes, logs, and non-claims.",
       "description_words": 23,
       "domain": "formal",
-      "lines": 87,
+      "lines": 93,
       "missing_relative_links": [],
       "name": "proof-artifact-replay-and-publication"
     },
@@ -955,7 +955,7 @@
       "description": "Certifies pseudo-Boolean feasibility, optimization, counting-related transformations, and lower/upper bounds using VeriPB proof logs and optional PBLean reconstruction.",
       "description_words": 17,
       "domain": "formal",
-      "lines": 86,
+      "lines": 90,
       "missing_relative_links": [],
       "name": "pseudo-boolean-veripb-certification"
     },
@@ -1027,7 +1027,7 @@
       "description": "Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum reductions without silently reusing classical ROM reasoning.",
       "description_words": 18,
       "domain": "formal",
-      "lines": 89,
+      "lines": 93,
       "missing_relative_links": [],
       "name": "qrom-and-post-quantum-proof-modeling"
     },
@@ -1035,7 +1035,7 @@
       "description": "Formalizes quantum cryptanalytic algorithms, reversible oracles, circuit transformations, correctness probabilities, and resource counts using SQIR/VOQC, QWIRE, Qbricks, or related proof frameworks.",
       "description_words": 21,
       "domain": "formal",
-      "lines": 89,
+      "lines": 94,
       "missing_relative_links": [],
       "name": "quantum-algorithm-circuit-and-resource-verification"
     },
@@ -1107,7 +1107,7 @@
       "description": "Certifies Boolean satisfiability witnesses or unsatisfiability results using independent evaluation and LRAT/FRAT-derived proof checking, optionally importing the result into Lean.",
       "description_words": 20,
       "domain": "formal",
-      "lines": 86,
+      "lines": 90,
       "missing_relative_links": [],
       "name": "sat-lrat-certification"
     },
@@ -1115,7 +1115,7 @@
       "description": "Uses Cryptol specifications and SAW symbolic execution/refinement to verify C/LLVM, Rust/MIR, Java, or other supported implementations against executable bit-level cryptographic models.",
       "description_words": 21,
       "domain": "formal",
-      "lines": 86,
+      "lines": 91,
       "missing_relative_links": [],
       "name": "saw-cryptol-program-refinement"
     },

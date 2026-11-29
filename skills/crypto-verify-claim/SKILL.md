@@ -37,6 +37,9 @@ computation, or a prior independent check that covers the same claim and scope.
 An incomplete proof is unresolved unless a valid contradiction refutes the
 claim. Conditional lemmas remain useful with their open premises visible.
 
+For a supplied theorem or certificate, choose the matching [replay procedure](../formal-methods-router/references/proof-workflows.md#worked-paths).
+Restate the expected claim before checking the named theorem or encoded instance.
+
 Reuse prior verification when the claim, source revision, assumptions, and
 evidence scope match; identify it as reused. A recorded citation alone cannot
 stand in for a prior correctness check. An explicit request for fresh independent

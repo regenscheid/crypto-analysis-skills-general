@@ -17,6 +17,8 @@ The target composes a block cipher, tweakable cipher, stream cipher, hash, or pe
 
 ## Operating procedure
 
+For a machine-checked game transition, adapt the [one-time pad coupling](../easycrypt-proof-development/references/game-replay.md). Write the invariant covering the nonce table, query history and adversary state before relating repeated calls in a mode proof.
+
 1. **Specify the complete interface.** Key, nonce/IV, associated data, plaintext, ciphertext, tag, lengths, formatting, errors, state, rekeying, and decryption-before-verification behavior.
 2. **Separate security goals.** Formalize confidentiality and authenticity independently and jointly. State nonce-respecting, nonce-misuse, deterministic, online, robust/committing, single/multi-user, and chosen-ciphertext properties actually claimed.
 3. **Map primitive assumptions and reductions.** Identify PRP/PRF/tweakable-PRP/hash/permutation assumptions, reduction terms, query/length limits, birthday terms, tag terms, and proof gaps caused by real encodings or variable lengths.

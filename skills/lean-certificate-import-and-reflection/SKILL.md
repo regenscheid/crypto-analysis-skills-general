@@ -14,6 +14,11 @@ metadata:
 
 # Lean Certificate Import and Reflection
 
+For an end-to-end example, prove that any disagreement between two SHA-256
+choice expressions satisfies the exact CNF whose LRAT refutation Lean checks.
+The independent consumer asserts the equation on the original bits.
+[Certificate-to-theorem walkthrough](references/choice-certificate.md)
+
 ## Purpose
 
 Imports externally generated SAT, pseudo-Boolean, algebraic, or other certificates into Lean and proves the connection from the encoded problem back to the original cryptographic proposition.

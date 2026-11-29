@@ -48,7 +48,7 @@ This skill is an optional specialist route. Completion of an ordinary cryptanaly
 3. Define serialization and deserialization with lengths and canonicality conditions. Prove round trips in both directions under the correct domains.
 4. Separate word-level wrapping identities from integer range lemmas. For algorithms intended to avoid overflow, prove the bounds; for wrapping algorithms, state modular equality directly.
 5. Model carries, borrows, high/low multiplication, arithmetic versus logical shifts, and platform intrinsics explicitly. Treat undefined or implementation-defined source behavior as a separate obligation.
-6. Use `bv_decide` or other kernel-checked finite procedures for suitably bounded goals, but record proof-term/replay costs and avoid native shortcuts when the trust policy forbids them.
+6. For a fixed width, `bv_decide` can lower a goal to SAT and check its certificate with a verified checker running as native code. Inspect `#print axioms` for the named theorem on the pinned Lean version and record the native-computation dependency when present. For symbolic widths, try an algebraic proof such as the [Feistel round trip](../lean-cryptographic-formalization/references/lean-replay.md).
 7. For larger bit-vector properties, lower to SAT/SMT with a proved encoding or reconstructable proof and independently validate counterexample assignments against the Lean model.
 8. Cross-check known vectors and randomly generated words against an independent implementation, including all-zeros, all-ones, boundary carries, and maximum shift counts.
 9. Export abstraction lemmas connecting words to `ZMod`, integers, fields, and array-based code models so higher-level proofs need not unfold bits.

@@ -1,0 +1,3 @@
+session Programmed_Point_Reduction = Oneway2Hiding +
+  theories
+    Check_Programmed_Point

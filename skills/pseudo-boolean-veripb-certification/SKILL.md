@@ -14,6 +14,10 @@ metadata:
 
 # Pseudo-Boolean and VeriPB Certification
 
+For an optimization proof, match a feasible word to a certified lower bound
+on the same objective. The seven-bit example also shows why the original
+witness has to be repriced when a variable's cost changes. [Minimum-distance replay](references/hamming-distance.md)
+
 ## Purpose
 
 Certifies pseudo-Boolean feasibility, optimization, counting-related transformations, and lower/upper bounds using VeriPB proof logs and optional PBLean reconstruction.
@@ -79,7 +83,7 @@ This skill is an optional specialist route. Completion of an ordinary cryptanaly
 ## Associated primary references
 
 - **VERIPB-HOME** — [VeriPB](https://veripb.org/) (2026) — VeriPB project. `official-project`.
-- **VERIPB-REPO** — [VeriPB repository](https://github.com/VeriPB/VeriPB) (2026) — VeriPB project. `official-repository`.
+- **VERIPB-REPO** — [VeriPB repository](https://gitlab.com/MIAOresearch/software/VeriPB) (2026) — VeriPB project. `official-repository`.
 - **PBLEAN26** — [PBLean: Importing Pseudo-Boolean Proofs into Lean](https://arxiv.org/abs/2602.08692) (2026) — PBLean authors. `research-paper`.
 - **PBLEAN-REPO** — [PBLean repository](https://github.com/leansolving/pblean) (2026) — PBLean project. `official-repository`.
 

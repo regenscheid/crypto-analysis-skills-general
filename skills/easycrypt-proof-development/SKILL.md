@@ -14,6 +14,13 @@ metadata:
 
 # EasyCrypt Proof Development
 
+The [one-time pad walkthrough](references/game-replay.md) couples two games
+for a stateful observer. The [adaptive birthday proof](references/birthday-replay.md)
+bounds collisions among outputs at distinct queried inputs by `q(q−1)/(2N)`.
+The [replay script](scripts/check_games.sh) checks both proofs, their independent
+consumers and four deliberate changes to the games. The [authoring exercises](references/game-authoring.md)
+extend the examples to a second adaptive message and an exact collision probability.
+
 ## Purpose
 
 Develops and checks computational cryptographic proofs in EasyCrypt using modules, probabilistic programs, relational judgments, equivalence reasoning, and concrete bounds.

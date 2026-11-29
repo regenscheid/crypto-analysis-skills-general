@@ -43,6 +43,10 @@ This skill is an optional specialist route. Completion of an ordinary cryptanaly
 
 ## Operating procedure
 
+The [coherent XOR-oracle example](../lean-cryptographic-formalization/references/lean-replay.md) gives the linear action of one fixed function on a superposition. A QROM game additionally samples a function, allows the specified coherent queries, and relates the adversary's measured success in two experiments. Identify the theorem supplying this transition and its query-dependent loss.
+
+For a complete oracle change, build the [Isabelle one-way-to-hiding reduction](references/programmed-point.md). It couples a uniform function to a function programmed at a hidden input, instantiates the published mixed-state theorem, and derives a lower bound on the probability of detecting a query to that input.
+
 1. Define whether the adversary is classical, Q1, Q2, or a quantum algorithm with classical interfaces. Specify which oracles can be queried in superposition and how classical outputs/transcripts are measured.
 2. Identify every classical proof step using query observation, lazy sampling, adaptive programming, rewinding, forking, copying state, or conditional resampling.
 3. Select an appropriate QROM technique—measure-and-reprogram, compressed oracle, one-way-to-hiding, recording, or an available formal framework—and state its exact hypotheses and losses.

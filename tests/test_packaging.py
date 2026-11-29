@@ -46,6 +46,51 @@ class PackagingTests(unittest.TestCase):
         second = build_bundle(ROOT, Path(self.tmp.name) / 'second', names=['crypto-verify-claim', 'crypto-investigate'])
         self.assertEqual(first, second)
 
+    def test_proof_sources_pins_and_certificates_survive_packaging(self):
+        resources = {
+            'lean-cryptographic-formalization': [
+                'assets/lean-example/' + name for name in
+                ('CryptoProofs.lean', 'Audit.lean', 'Hamming.lean', 'CheckHamming.lean',
+                 'lean-toolchain', 'lakefile.toml', 'lake-manifest.json')
+            ],
+            'easycrypt-proof-development': ['assets/PadHop.ec', 'assets/CheckPad.ec',
+                                            'assets/AdaptiveBirthday.ec', 'assets/CheckBirthday.ec',
+                                            'assets/PracticeGames.ec'],
+            'sat-lrat-certification': ['assets/choice.cnf', 'assets/choice.lrat.txt'],
+            'lean-certificate-import-and-reflection': ['assets/choice-lean/Choice.lean',
+                                                       'assets/choice-lean/CheckChoice.lean'],
+            'pseudo-boolean-veripb-certification': ['assets/distance.opb', 'assets/distance.pbp'],
+            'saw-cryptol-program-refinement': ['assets/sha256-padding/' + name for name in
+                                               ('sha256_padding.c', 'SHA256Padding.cry', 'verify.saw')],
+            'qrom-and-post-quantum-proof-modeling': ['assets/' + name for name in
+                                                     ('ROOT', 'Point_Oracle.thy', 'Programmed_Point.thy',
+                                                      'Check_Programmed_Point.thy')],
+            'proof-artifact-replay-and-publication': ['references/local-replay.md'],
+        }
+        executables = {
+            'easycrypt-proof-development': 'scripts/check_games.sh',
+            'proof-artifact-replay-and-publication': 'scripts/replay_proofs.py',
+            'pseudo-boolean-veripb-certification': 'scripts/replay_distance.py',
+            'qrom-and-post-quantum-proof-modeling': 'scripts/check_o2h.py',
+            'sat-lrat-certification': 'scripts/replay_choice.py',
+            'saw-cryptol-program-refinement': 'scripts/replay_sha256_padding.py',
+        }
+        manifest = build_bundle(ROOT, self.output, names=list(resources))
+        packet = (self.output / 'context.md').read_bytes()
+        for item in manifest['skills']:
+            skill = item['skill_id']
+            with zipfile.ZipFile(self.output / item['archive']) as archive:
+                for relative in resources[skill]:
+                    path = f'skills/{skill}/{relative}'
+                    body = (ROOT / path).read_bytes()
+                    with self.subTest(path=path):
+                        self.assertEqual(archive.read(f'{skill}/{relative}'), body)
+                        self.assertIn(f'## File: {path}\n\n'.encode() + body, packet)
+                if skill in executables:
+                    script = f'{skill}/{executables[skill]}'
+                    self.assertEqual(archive.read(script), (ROOT / 'skills' / script).read_bytes())
+                    self.assertNotIn(f'## File: skills/{script}\n'.encode(), packet)
+
     def test_existing_output_is_not_overwritten(self):
         self.output.mkdir()
         sentinel = self.output / 'keep.txt'

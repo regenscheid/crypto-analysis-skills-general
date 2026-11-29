@@ -41,7 +41,10 @@ ENTRY_POINTS = {
 STARTER_EXCLUDED = {'crypto-magma'}
 # The fallback record; the Atlas platform keeps its own (its ledger).
 RECORD_SKILL = 'crypto-workbench-knowledge'
-TEXT_SUFFIXES = {'.md', '.txt', '.json', '.yaml', '.yml', '.toml'}
+TEXT_SUFFIXES = {
+    '.md', '.txt', '.json', '.yaml', '.yml', '.toml', '.lean', '.ec', '.cnf',
+    '.opb', '.pbp', '.c', '.cry', '.saw', '.thy',
+}
 PACK_NAME = 'crypto-analysis-skills-general'
 PLUGIN_NAME = 'crypto-analysis-skills'
 EPOCH = (1980, 1, 1, 0, 0, 0)
@@ -263,7 +266,8 @@ def _per_skill_zips(root, output, selected, sources, catalog, manifest, profile,
         with zipfile.ZipFile(archive_path, 'w', compression=zipfile.ZIP_DEFLATED) as archive:
             for relative, body in files.items():
                 archive.writestr(_zip_entry(name + '/' + relative), body)
-                if Path(relative).suffix in TEXT_SUFFIXES:
+                path = Path(relative)
+                if path.suffix in TEXT_SUFFIXES or path.name in {'lean-toolchain', 'ROOT'}:
                     packet.append(f'## File: skills/{name}/{relative}\n\n' + body.decode('utf-8'))
                     included.add(f'skills/{name}/{relative}')
         links = outside_links(name, files)

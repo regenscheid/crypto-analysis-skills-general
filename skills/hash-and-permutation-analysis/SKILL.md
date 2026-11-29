@@ -17,6 +17,8 @@ The target is a hash function, XOF, compression function, sponge/duplex construc
 
 ## Operating procedure
 
+For a proof of a hash implementation or encoding, see the [SHA-256 choice certificate](../sat-lrat-certification/references/choice-replay.md) and the [length-framing collision lemma](../lean-cryptographic-formalization/references/lean-replay.md). For a collision bound, additionally fix the game, output length, oracle interface and query budget.
+
 1. **Formalize the target notion.** Collision, chosen-prefix collision, near collision, preimage, second preimage, multicollision, herding/commitment, indifferentiability, state recovery, or permutation distinguisher. State fixed- versus variable-length and target-message conditions.
 2. **Map the construction.** Compression mode, chaining value, message schedule, feedforward, padding, counters, domain separation, rate/capacity, absorb/squeeze, finalization, and output truncation.
 3. **Establish generic baselines.** Include collision, preimage, second-preimage, multicollision, long-message, many-target, capacity, and quantum baselines under the exact domain/output lengths.
