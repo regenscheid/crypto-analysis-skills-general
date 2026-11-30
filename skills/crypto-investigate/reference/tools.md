@@ -1,6 +1,6 @@
 # Research retrieval by capability
 
-> Part of `crypto-investigate`. This is the one retrieval reference for the pack;
+> Part of `crypto-investigate`. This is the retrieval entry point for the pack;
 > the object-level skills and `crypto-review` point here instead of carrying their
 > own tool lists. Use the capability needed, not a provider or tool name. No
 > connector is required or preconfigured.
@@ -26,6 +26,10 @@ that serves the need:
 
 Without any retrieval, use inspected supplied material and flag the unavailable
 coverage; model recall does not replace a primary source read.
+
+For a survey, search an earlier period and recent first postings separately.
+The [library search guide](library-search.md) shows how to choose filters,
+retrieve larger pages, and reorder or page a saved set when a library is available.
 
 **Quotes come from the page actually read**, whatever the source: copy the words
 exactly from one page or passage returned in this session, with its locator
@@ -56,6 +60,7 @@ above, not prerequisites; use whatever equivalent the session offers.
 | Server | Tool | Use |
 |---|---|---|
 | `library-mcp` | `find_papers(query)` | One search over the library, ePrint and scholarly indexes; says what is held |
+| | `search_library(query)` | Search held texts and group the best matching passages by paper |
 | | `read_paper(identifier, start_page, page_count)` | Read held text as whole pages (physical page numbers, 1–5 pages a call) |
 | | `search_in_paper(identifier, phrase)` | Find a literal phrase in one held text; returns page numbers |
 | | `paper_statements(identifier, kind)` | The paper's numbered theorems, lemmas and definitions, each with its page |
